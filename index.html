@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#230d25">
+<title>Happy Birthday Dimpal ❤️</title>
+<style>
+:root{--pink:#ff8fb8;--gold:#f6d58a;--cream:#fff4ed}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at top,#51234d 0,#230d25 48%,#120914 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;text-align:center}
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:36px 18px;position:relative;overflow:hidden}
+.kicker{letter-spacing:5px;text-transform:uppercase;color:var(--gold);font:12px Arial,sans-serif}
+h1{font-size:clamp(42px,10vw,82px);line-height:1.05;margin:18px 0;color:#ffe0ec;text-shadow:0 0 24px #ff8fb866}
+.hero p{font-size:19px;max-width:560px;line-height:1.7;color:#f8dce8}
+button{border:0;border-radius:999px;padding:14px 25px;background:linear-gradient(120deg,#ff8fb8,#f5d18b);color:#35132d;font-weight:bold;font-size:15px;cursor:pointer;margin:12px}
+section{padding:58px 18px;max-width:1000px;margin:auto}
+h2{font-size:clamp(28px,6vw,42px);color:var(--gold);margin:0 0 14px}
+.sub{color:#e8c9d8;line-height:1.7}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:26px}
+.gallery img{width:100%;height:360px;object-fit:cover;border-radius:18px;border:1px solid #f6d58a66;box-shadow:0 12px 30px #0005}
+.letter{max-width:720px;margin:24px auto;padding:28px;border:1px solid #f6d58a77;border-radius:20px;background:#ffffff0a;line-height:1.9;font-size:18px}
+footer{padding:35px 15px;color:#e8c9d8}
+.heart{position:fixed;bottom:-30px;color:#ff8fb8;animation:float 9s linear infinite;pointer-events:none;opacity:.7}
+@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+#surprise{display:none;font-size:22px;color:#ffe0ec;line-height:1.8;margin:22px auto;max-width:650px}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="kicker">A little surprise, made with love</div>
+  <h1>Happy Birthday<br>Dimpal ❤️</h1>
+  <p>To my favourite person, my happiness and my forever. Today is all about you.</p>
+  <button onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">Open your surprise ✨</button>
+</div>
+<section id="memories">
+  <h2>Our Little World 💞</h2>
+  <p class="sub">Every picture holds a memory. Every memory reminds me how lucky I am.</p>
+  <div class="gallery">
+    <img src="photo1.jpg" alt="Kishan and Dimpal together">
+    <img src="photo2.jpg" alt="Dimpal portrait">
+    <img src="photo3.jpg" alt="Kishan and Dimpal wedding memory">
+    <img src="photo4.jpg" alt="Kishan and Dimpal together">
+    <img src="photo5.jpg" alt="Dimpal wedding portrait">
+  </div>
+</section>
+<section>
+  <h2>A Letter For You 💌</h2>
+  <div class="letter">
+    My dearest Dimpal,<br><br>
+    Happy Birthday, my love! You make ordinary days feel special just by being in them.
+    Thank you for your smile, your care, and all the beautiful moments we share.
+    I wish you endless happiness, good health, and every dream coming true.
+    May I keep making memories with you, today and always.<br><br>
+    With all my love,<br><strong>Kishan ❤️</strong>
+  </div>
+  <button onclick="document.getElementById('surprise').style.display='block';this.style.display='none'">One last surprise ❤️</button>
+  <div id="surprise">તું મારી જિંદગીની સૌથી સુંદર ભેટ છે, ડિમ્પલ. દરેક જન્મદિવસે તારા ચહેરા પર આવું જ હાસ્ય રહે. હું તને આજે પણ એટલો જ પ્રેમ કરું છું, અને હંમેશા કરતો રહીશ. ❤️</div>
+</section>
+<footer>Made with endless love · Kishan &amp; Dimpal</footer>
+<script>
+for(let i=0;i<18;i++){const h=document.createElement('span');h.className='heart';h.textContent='❤';h.style.left=Math.random()*100+'%';h.style.animationDelay=(Math.random()*9)+'s';h.style.fontSize=(12+Math.random()*20)+'px';document.body.appendChild(h)}
+</script>
+</body>
+</html>
